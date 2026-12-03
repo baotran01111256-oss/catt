@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="240" viewBox="0 0 200 240">
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3c6a4"/>
+      <stop offset="1" stop-color="#dfa17c"/>
+    </linearGradient>
+    <linearGradient id="skinSoft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8d7ba"/>
+      <stop offset="1" stop-color="#eeb28e"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5a4138"/>
+      <stop offset="1" stop-color="#382a25"/>
+    </linearGradient>
+    <linearGradient id="sage" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#93ad96"/>
+      <stop offset="1" stop-color="#6f8c75"/>
+    </linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0d5"/>
+      <stop offset="1" stop-color="#e8c99f"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c69a72"/>
+      <stop offset="1" stop-color="#a57655"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#4b3426" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <path d="M41 220 Q22 132 38 73 Q49 26 99 20 Q153 18 169 67 Q185 128 161 220Z" fill="url(#cream)" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M53 117 Q99 91 150 117 L157 207 Q102 227 45 207Z" fill="url(#sage)" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M66 111 L58 76 M136 111 L145 76" fill="none" stroke="#526e58" stroke-width="10" stroke-linecap="round"/>
+  <path d="M71 159 Q100 174 132 158 L128 203 Q99 214 73 202Z" fill="#87a18a" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M83 179 Q100 186 118 178" fill="none" stroke="#d7e1d3" stroke-width="4"/>
+  <ellipse cx="65" cy="222" rx="31" ry="14" fill="url(#cream)" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="137" cy="222" rx="31" ry="14" fill="url(#cream)" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

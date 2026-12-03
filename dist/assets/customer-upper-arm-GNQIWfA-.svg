@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="130" viewBox="0 0 60 130">
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3c6a4"/>
+      <stop offset="1" stop-color="#dfa17c"/>
+    </linearGradient>
+    <linearGradient id="skinSoft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8d7ba"/>
+      <stop offset="1" stop-color="#eeb28e"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5a4138"/>
+      <stop offset="1" stop-color="#382a25"/>
+    </linearGradient>
+    <linearGradient id="sage" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#93ad96"/>
+      <stop offset="1" stop-color="#6f8c75"/>
+    </linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0d5"/>
+      <stop offset="1" stop-color="#e8c99f"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c69a72"/>
+      <stop offset="1" stop-color="#a57655"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#4b3426" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <path d="M11 8 Q30 -2 49 9 L45 113 Q31 128 15 115Z" fill="url(#skin)" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10 8 Q30 -5 50 9 L48 35 Q30 27 11 36Z" fill="url(#sage)" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

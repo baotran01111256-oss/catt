@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="300" viewBox="0 0 240 300">
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3c6a4"/>
+      <stop offset="1" stop-color="#dfa17c"/>
+    </linearGradient>
+    <linearGradient id="skinSoft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8d7ba"/>
+      <stop offset="1" stop-color="#eeb28e"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5a4138"/>
+      <stop offset="1" stop-color="#382a25"/>
+    </linearGradient>
+    <linearGradient id="sage" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#93ad96"/>
+      <stop offset="1" stop-color="#6f8c75"/>
+    </linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0d5"/>
+      <stop offset="1" stop-color="#e8c99f"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c69a72"/>
+      <stop offset="1" stop-color="#a57655"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#4b3426" flood-opacity=".16"/>
+    </filter>
+  </defs>
+    <path d="M25 288 Q32 250 83 238 L157 238 Q208 250 215 288Z" fill="url(#sage)" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M94 207 L92 244 Q120 264 148 244 L146 205" fill="url(#skin)" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M27 133 Q17 54 67 24 Q120 -11 174 22 Q222 52 213 137 L200 200 Q184 237 120 240 Q55 237 39 199Z" fill="url(#hair)" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="120" cy="132" rx="83" ry="102" fill="url(#skinSoft)" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M40 109 Q49 48 111 39 Q172 31 201 86 Q159 67 122 79 Q84 91 46 130Z" fill="url(#hair)"/>
+    <path d="M39 135 Q25 124 34 154 Q41 174 53 164 M201 135 Q215 124 206 154 Q199 174 187 164" fill="url(#skinSoft)" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M70 133 Q82 143 94 133 M146 133 Q158 143 170 133" fill="none" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+         <path d="M87 181 Q120 210 153 181 Q145 220 120 220 Q95 220 87 181Z" fill="#a85f58" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+         <path d="M105 207 Q120 214 135 207" fill="none" stroke="#ef9c91" stroke-width="5" stroke-linecap="round"/>
+    <path d="M120 142 L113 169 Q120 175 129 169" fill="none" stroke="#c18068" stroke-width="3"/>
+    <ellipse cx="66" cy="171" rx="17" ry="9" fill="#e89385" opacity=".25"/>
+    <ellipse cx="174" cy="171" rx="17" ry="9" fill="#e89385" opacity=".25"/>
+    <path d="M57 90 Q76 75 95 83 M145 83 Q164 75 183 90" fill="none" stroke="#6b4a3d" stroke-width="5" stroke-linecap="round"/>
+    <path d="M78 58 Q112 38 152 53" fill="none" stroke="#806052" stroke-width="6" opacity=".38" stroke-linecap="round"/>
+  </svg>

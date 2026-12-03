@@ -1,6 +1,6 @@
 {
   "name": "tiem-meo-mem",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "description": "Game 2D nhẹ nhàng về chú mèo chủ tiệm dạy chăm sóc da và trang điểm.",
@@ -8,7 +8,8 @@
     "dev": "vite --host 0.0.0.0 --port 3000",
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0 --port 4173",
-    "check": "node --check src/main.js"
+    "check": "node --check src/main.js",
+    "assets": "node scripts/build-vector-assets.mjs"
   },
   "dependencies": {
     "phaser": "^3.90.0"

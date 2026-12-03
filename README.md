@@ -1,6 +1,6 @@
 # Tiệm Mèo Mềm
 
-Game 2D tương tác về những chú mèo chủ tiệm giúp khách làm quen với chăm sóc da và trang điểm. Người chơi thao tác trực tiếp trong tiệm: tạo bọt, xoa nhẹ lên mặt, xả nước và nhận phần thưởng; kiến thức xuất hiện ngắn ngay trong lúc chơi.
+Game 2D nhẹ nhàng về những chú mèo chủ tiệm giúp khách làm quen với chăm sóc da và trang điểm. Bản hiện tại là **đoạn vertical slice 25 giây** để duyệt chất lượng hình ảnh và chuyển động trước khi mở rộng buổi chơi.
 
 ## Chạy game
 
@@ -9,40 +9,39 @@ npm install
 npm run dev
 ```
 
-Mở `http://localhost:3000`. Game hỗ trợ thao tác chạm trên điện thoại và chuột trên máy tính.
+Mở `http://localhost:3000`. Có thể chơi bằng chuột hoặc thao tác chạm.
+
+## Đoạn thử hiện tại
+
+- Nhân vật dựng hoàn toàn bằng **vector/cutout 2D**, các chi và khớp chuyển động riêng; không dùng ảnh AI cho nhân vật.
+- Khách bước vào bằng dáng đi có nhịp chân, dừng lại và ngồi xuống ghế.
+- Mèo đứng cạnh, dùng tay lấy miếng mút và thao tác trực tiếp lên má khách.
+- Camera cận vào bàn trang điểm: gương mặt khách nằm **trong gương**, vẫn thấy vai, bàn tay mèo và dụng cụ.
+- Có biểu cảm, chớp mắt, chuyển động đuôi, bọt, ánh sáng và âm thanh tổng hợp.
+- Nút `↻` cho phép xem lại đoạn thử.
+
+Đây mới là bản duyệt cảm giác trình diễn, chưa phải buổi chơi đầy đủ 5–10 phút.
 
 ## Kiểm tra và đóng gói
 
 ```bash
 npm run check
+npm run assets
 npm run build
 npm run preview
 ```
 
 Bản production được tạo trong `dist/`.
 
-## Bản chơi dọc hiện tại
+## Công nghệ và cấu trúc
 
-- Chọn Bơ, Miso hoặc Mun và đặt tên riêng.
-- Linh bước vào tiệm với yêu cầu làm sạch dịu nhẹ.
-- Chạm chai để tạo bọt, kéo bọt lên mặt, giữ và xoa qua ba vùng, rồi kéo nước để rửa.
-- Có chuyển động nhân vật, hạt sáng, âm thanh tổng hợp, gợi ý trực quan và phần thưởng trong game.
-- Không có chuỗi câu hỏi trắc nghiệm, giới hạn thời gian hoặc màn hình thua.
-
-## Công nghệ
-
-- [Phaser 3](https://phaser.io/) cho canvas, animation, input và particle.
+- [Phaser 3](https://phaser.io/) cho canvas, animation, camera và particle.
 - [Vite](https://vitejs.dev/) cho development server và production build.
-- Asset WebP có kênh alpha, được tiền xử lý từ các minh họa cùng phong cách.
-
-## Cấu trúc chính
-
-- `src/main.js` — cấu hình game và kích thước theo hướng màn hình.
-- `src/scenes/BootScene.js` — tải asset và tạo texture dùng chung.
-- `src/scenes/SelectScene.js` — chọn mèo và đặt tên.
-- `src/scenes/ShopScene.js` — vòng chơi phục vụ khách.
-- `src/art.js` — phông tiệm, nút game và hiệu ứng.
-- `src/audio.js` — âm thanh tổng hợp bằng Web Audio.
+- SVG dựng từ `scripts/build-vector-assets.mjs`, cùng nét vẽ, bảng màu và ánh sáng.
+- `src/rigs.js` — rig cutout, khớp vai/khuỷu/hông/gối và IK cho tay.
+- `src/scenes/SalonScene.js` — đoạn đi, ngồi, lấy đồ, cận gương và thao tác.
+- `src/scenes/VectorBootScene.js` — tải texture vector và tạo texture hiệu ứng.
+- `src/art.js`, `src/audio.js` — tiện ích hình và âm thanh.
 - `GAME_DESIGN.md` — các quyết định thiết kế và thay đổi sau phản hồi.
 
 Kiến thức trong game là thông tin chung, không thay thế tư vấn cho tình trạng da cụ thể.

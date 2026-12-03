@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="210" viewBox="0 0 180 210">
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3c6a4"/>
+      <stop offset="1" stop-color="#dfa17c"/>
+    </linearGradient>
+    <linearGradient id="skinSoft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8d7ba"/>
+      <stop offset="1" stop-color="#eeb28e"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5a4138"/>
+      <stop offset="1" stop-color="#382a25"/>
+    </linearGradient>
+    <linearGradient id="sage" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#93ad96"/>
+      <stop offset="1" stop-color="#6f8c75"/>
+    </linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0d5"/>
+      <stop offset="1" stop-color="#e8c99f"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c69a72"/>
+      <stop offset="1" stop-color="#a57655"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#4b3426" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <path d="M62 151 L61 192 Q88 211 119 191 L117 146" fill="url(#skin)" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M29 99 Q19 37 65 17 Q113 -3 148 30 Q168 52 157 107 L145 153 Q128 172 92 159 L44 153 Q29 137 29 99Z" fill="url(#hair)" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M54 64 Q91 28 132 48 L145 87 L163 109 L148 120 Q141 158 103 169 Q66 172 51 135 L43 96Z" fill="url(#skin)" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M48 84 Q61 47 105 41 Q138 39 151 61 Q113 56 83 76 L51 105Z" fill="url(#hair)"/>
+  <path d="M52 106 Q40 99 43 116 Q46 133 60 132" fill="url(#skinSoft)" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M125 91 Q134 85 141 92" fill="none" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="136" cy="93" r="4" fill="#493a32"/>
+  <path d="M143 136 Q151 141 156 134" fill="none" stroke="#a65f56" stroke-width="3" stroke-linecap="round"/>
+  <path d="M163 109 L148 120" fill="none" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M70 56 Q101 33 128 48" fill="none" stroke="#7a5c4d" stroke-width="5" opacity=".45"/>
+</svg>

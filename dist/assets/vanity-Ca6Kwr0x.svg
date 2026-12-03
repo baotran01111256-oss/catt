@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="220" viewBox="0 0 380 220">
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3c6a4"/>
+      <stop offset="1" stop-color="#dfa17c"/>
+    </linearGradient>
+    <linearGradient id="skinSoft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8d7ba"/>
+      <stop offset="1" stop-color="#eeb28e"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5a4138"/>
+      <stop offset="1" stop-color="#382a25"/>
+    </linearGradient>
+    <linearGradient id="sage" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#93ad96"/>
+      <stop offset="1" stop-color="#6f8c75"/>
+    </linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0d5"/>
+      <stop offset="1" stop-color="#e8c99f"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c69a72"/>
+      <stop offset="1" stop-color="#a57655"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#4b3426" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <path d="M32 97 L347 97 L329 206 L52 206Z" fill="url(#wood)" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 82 Q189 65 358 82 L358 108 Q190 122 22 108Z" fill="#d7b189" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M68 124 L312 124 M62 164 L318 164" stroke="#8f684c" stroke-width="3" opacity=".55"/>
+  <circle cx="190" cy="144" r="7" fill="#6e503e"/>
+  <path d="M79 94 L72 51 M304 94 L312 48" stroke="#493a32" stroke-width="7" stroke-linecap="round"/>
+  <path d="M53 46 Q72 20 91 46 M283 43 Q304 15 326 44" fill="#e4b85f" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M107 84 L112 42 Q139 28 165 42 L170 84Z" fill="#f3d9b5" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M224 84 L230 48 Q250 34 272 48 L278 84Z" fill="#b97868" stroke="#493a32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

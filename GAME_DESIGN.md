@@ -63,5 +63,21 @@
 
 - Bản đầu là web tĩnh responsive, đã kiểm tra luồng chơi bằng JSDOM.
 - **Phản hồi sau trải nghiệm:** bản đầu có kiến thức nhưng cảm giác như một trang web/bài quiz, chưa giống game.
-- **Điều chỉnh đang thực hiện:** làm lại thành màn chơi 2D game-first bằng canvas, có nhân vật chuyển động, kéo thả, thao tác trực tiếp, hiệu ứng, âm thanh và phần thưởng. Không đi qua trang giới thiệu hoặc chuỗi trắc nghiệm; kiến thức chỉ xuất hiện ngắn đúng lúc.
-- Chỉ làm một đoạn chơi dọc ngắn để đánh giá cảm giác trước khi mở rộng.
+- Bản 2D tiếp theo vẫn bị đánh giá là cẩu thả: đồ họa mang cảm giác AI, chuyển động trượt/tưng, mèo không trực tiếp thao tác lên khách, cảnh cận mặt bị tách thành “cái đầu biết bay”.
+
+## Định hướng sửa lại về hình ảnh và chuyển động
+
+- Không tiếp tục vá bản 2D hiện tại và không dùng ảnh AI ghép chuyển động cho nhân vật chính.
+- Chuyển sang phong cách vector/cutout 2D thống nhất, có các bộ phận tay chân riêng để tạo animation có tiếp xúc thật.
+- Khách phải có chu trình đi vào, dừng lại, ngồi xuống ghế, xoay người và biểu cảm tự nhiên.
+- Mèo đứng cạnh khách, trực tiếp đưa tay lấy đồ và thao tác lên mặt khách.
+- Cảnh skincare/makeup diễn ra tại bàn trang điểm: khách ngồi đối diện gương; camera có thể cận gương mặt trong gương nhưng vẫn thấy vai, gáy, bàn tay mèo và bối cảnh, không tách đầu lơ lửng.
+- Chỉ dựng một đoạn animation/gameplay ngắn để duyệt cảm giác trước khi làm tiếp.
+
+## Vertical slice đang có trong workspace
+
+- Dựng bằng Phaser + SVG/cutout rig, không còn nạp asset WebP/AI trong luồng chạy.
+- Một đoạn khoảng 25 giây: khách đi vào → dừng → ngồi → mèo lấy miếng mút → camera vào gương → chấm bọt → khách cười và camera trở lại.
+- Có IK cho tay mèo, khớp chân khi đi/ngồi, chớp mắt, thở, đuôi, bọt và âm thanh tổng hợp.
+- Có nút xem lại; chưa mở rộng thành buổi chơi 5–10 phút hoặc thêm B/C.
+- Đã kiểm tra bằng build production và một trình duyệt giả lập có canvas để chạy toàn bộ timeline, không phát sinh lỗi runtime.
