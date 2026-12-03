@@ -61,9 +61,7 @@
 
 ## Hiện trạng bản thử A
 
-- Đã dựng bản web tĩnh responsive, chạy không cần thư viện.
-- Có ba tạo hình mèo, đặt tên riêng, chọn màu điểm nhấn và phụ kiện.
-- Có ba nhịp hướng dẫn, hai lựa chọn kiến thức, phần thực hành chạm và tổng kết.
-- Có gợi ý theo yêu cầu, giải thích “Vì sao?”, ba phần ôn nhanh và gợi ý ôn dựa trên số lần cần hỗ trợ.
-- Đã kiểm tra cú pháp và luồng chơi bằng JSDOM: tùy chỉnh mèo → gặp khách → trả lời → thực hành → tổng kết → ôn tập → chơi lại.
-- Asset WebP đã được nén để tải nhanh; tổng dung lượng bốn ảnh khoảng 122 KB.
+- Bản đầu là web tĩnh responsive, đã kiểm tra luồng chơi bằng JSDOM.
+- **Phản hồi sau trải nghiệm:** bản đầu có kiến thức nhưng cảm giác như một trang web/bài quiz, chưa giống game.
+- **Điều chỉnh đang thực hiện:** làm lại thành màn chơi 2D game-first bằng canvas, có nhân vật chuyển động, kéo thả, thao tác trực tiếp, hiệu ứng, âm thanh và phần thưởng. Không đi qua trang giới thiệu hoặc chuỗi trắc nghiệm; kiến thức chỉ xuất hiện ngắn đúng lúc.
+- Chỉ làm một đoạn chơi dọc ngắn để đánh giá cảm giác trước khi mở rộng.

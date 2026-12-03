@@ -1,32 +1,48 @@
 # Tiệm Mèo Mềm
 
-Bản chơi thử web của một game thư giãn: người chơi chọn một chú mèo chủ tiệm, giúp vị khách đầu tiên làm quen với skincare và học qua những lựa chọn ngắn, dễ hiểu.
+Game 2D tương tác về những chú mèo chủ tiệm giúp khách làm quen với chăm sóc da và trang điểm. Người chơi thao tác trực tiếp trong tiệm: tạo bọt, xoa nhẹ lên mặt, xả nước và nhận phần thưởng; kiến thức xuất hiện ngắn ngay trong lúc chơi.
 
 ## Chạy game
 
-Không cần cài thư viện.
-
 ```bash
+npm install
 npm run dev
 ```
 
-Sau đó mở `http://localhost:3000`. Có thể mở trực tiếp `index.html`, nhưng nên chạy qua HTTP server để trình duyệt tải asset ổn định.
+Mở `http://localhost:3000`. Game hỗ trợ thao tác chạm trên điện thoại và chuột trên máy tính.
 
-## Phạm vi bản thử A
+## Kiểm tra và đóng gói
 
-- Ba tạo hình mèo, đặt tên riêng và chọn màu điểm nhấn/phụ kiện.
-- Ba nhịp hướng dẫn: làm mẫu, cùng làm hoặc tự thử.
-- Bài học làm sạch dịu nhẹ với lựa chọn kiến thức và thao tác chạm đơn giản.
-- Gợi ý theo yêu cầu, giải thích “Vì sao?”, không giới hạn thời gian và không màn hình thua.
-- Tổng kết ngắn cùng ba phần ôn nhanh: dưỡng ẩm, chống nắng và bức tranh tổng quan.
-- Lưu cục bộ tạo hình mèo bằng `localStorage`.
+```bash
+npm run check
+npm run build
+npm run preview
+```
 
-## Cấu trúc
+Bản production được tạo trong `dist/`.
 
-- `index.html` — khung trang.
-- `styles.css` — giao diện responsive và phong cách minh họa.
-- `game.js` — trạng thái, hội thoại, bài học và tương tác.
-- `assets/` — nhân vật minh họa.
-- `GAME_DESIGN.md` — các quyết định thiết kế đã thống nhất.
+## Bản chơi dọc hiện tại
+
+- Chọn Bơ, Miso hoặc Mun và đặt tên riêng.
+- Linh bước vào tiệm với yêu cầu làm sạch dịu nhẹ.
+- Chạm chai để tạo bọt, kéo bọt lên mặt, giữ và xoa qua ba vùng, rồi kéo nước để rửa.
+- Có chuyển động nhân vật, hạt sáng, âm thanh tổng hợp, gợi ý trực quan và phần thưởng trong game.
+- Không có chuỗi câu hỏi trắc nghiệm, giới hạn thời gian hoặc màn hình thua.
+
+## Công nghệ
+
+- [Phaser 3](https://phaser.io/) cho canvas, animation, input và particle.
+- [Vite](https://vitejs.dev/) cho development server và production build.
+- Asset WebP có kênh alpha, được tiền xử lý từ các minh họa cùng phong cách.
+
+## Cấu trúc chính
+
+- `src/main.js` — cấu hình game và kích thước theo hướng màn hình.
+- `src/scenes/BootScene.js` — tải asset và tạo texture dùng chung.
+- `src/scenes/SelectScene.js` — chọn mèo và đặt tên.
+- `src/scenes/ShopScene.js` — vòng chơi phục vụ khách.
+- `src/art.js` — phông tiệm, nút game và hiệu ứng.
+- `src/audio.js` — âm thanh tổng hợp bằng Web Audio.
+- `GAME_DESIGN.md` — các quyết định thiết kế và thay đổi sau phản hồi.
 
 Kiến thức trong game là thông tin chung, không thay thế tư vấn cho tình trạng da cụ thể.

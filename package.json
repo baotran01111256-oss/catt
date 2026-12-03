@@ -1,11 +1,19 @@
 {
   "name": "tiem-meo-mem",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "Game web nhẹ nhàng về chú mèo chủ tiệm dạy chăm sóc da và trang điểm.",
+  "type": "module",
+  "description": "Game 2D nhẹ nhàng về chú mèo chủ tiệm dạy chăm sóc da và trang điểm.",
   "scripts": {
-    "dev": "python3 -m http.server 3000 --bind 0.0.0.0",
-    "start": "python3 -m http.server 3000 --bind 0.0.0.0",
-    "check": "node --check game.js"
+    "dev": "vite --host 0.0.0.0 --port 3000",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "check": "node --check src/main.js"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "vite": "^6.4.6"
   }
 }
